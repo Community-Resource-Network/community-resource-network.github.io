@@ -8,7 +8,7 @@ import content from '../data/content.json';
 
 export default function Volunteer() {
   usePageTitle('Volunteer Opportunities');
-  const { volunteer, organization } = content;
+  const { volunteer } = content;
 
   return (
     <div className={styles.volunteer}>
@@ -80,7 +80,7 @@ export default function Volunteer() {
               Submit your application today and become part of our community 
               of dedicated volunteers making a difference.
             </p>
-            <Button href={organization.volunteerApplicationUrl} size="lg">
+            <Button to="/volunteer/apply" size="lg">
               Apply Now
             </Button>
           </motion.div>
